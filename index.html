@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form novalidate>
+        <div>
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="entre your full name" />
+        </div>
+        <br>
+        <div>
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="enter your email" />
+        </div>
+        <br>
+        <div>
+            <label for="phone">Phone number</label>
+            <input id="number" type="text" placeholder="enter 10 digit number" />
+        </div>
+        <br>
+        <div>
+            <label for="birth">date od birth</label>
+            <input id="birth" name="birth" type="date" />
+        </div>
+        <br>
+        <div>
+            <label for="password">Password</label>
+            <input id="password" type="password" placeholder="enter your password">
+        </div>
+        <div>
+            <label for="country ">country</label>
+            <select name="country " id="">country
+                <option value="">select a country</option>
+                <option>India</option>
+                <option>China</option>
+                <option>UK</option>
+                <option>US</option>
+        </div>
+        </select>
+<div>
+        <label for="cities ">cities</label>
+        <select name="country " id="country" >
+            
+        <option value="" select a city></option>
+        <option>Mumbai</option>
+        <option>Pune</option>
+        <option>chh.sambhajinager</option>
+        <option>Nashik</option>
+        </div>
+</select>
+        <br>
+        <br>
+        <br>
+        <button type="submit">submit</button>
+    </form>
+
+
+<div>
+<h2>List of fruits</h2>
+<p id="mango"data-product-id="abc1"data-prise="10">mango-<span>100</span></p>
+    <p id="Apple">apple-<span>40</span></p>
+    <p id="Apple">Banana-<span>70</span></p>
+
+
+</div>
+
+<script>
+    let mango=document.getElementById("mango");
+    console.log(mango.dataset.productId)
+    mango.dataset.colour="pik";
+    console.log(mango.dataset.colour);
+
+</script>
+
+<hr>
+<hr><hr>
+<br>
+<br>
+<div>
+    <label for="name">Name</label>
+    <input id="name" type="Name" placeholder="enter ypur full name">
+
+</div>
+<br>
+<div>
+    <label for="email">Email</label>
+    <input id="email" type="text" placeholder="enter your email"/>
+</div>
+<br>
+<div>
+    <label for="Phone">phone</label>
+    <input  id="phone" type="phone" placeholder="enter 10 digit phone number">
+
+</div>
+<br>
+<label for="location">location</label>
+<br>
+<select name="country" id="country">
+    <br>
+
+<option value="">select a place</option>
+<option>Banner</option>
+<option>Viman Nagar</option>
+<option>Hadapser</option>
+<option>Hinjewadi</option>
+</select>
+<br>
+<div>
+<label for="file">contact</label>
+<input id="file" type="file">
+</div>
+<br>
+<div>
+    <label for="experience">experience</label>
+    <input id="experience" type="checkbox"><span>yes</span>
+    <input id="experience"type="checkbox"><span>No</span>
+</div>
+<br>
+<div>
+    <label for="salery">salery</label>
+    <input id="experience"type="number"placeholder="expected salary"/>
+</div>
+<div>
+<label for="shift">Day shift</label>
+<input id="shift"type="checkbox"/>
+ <label for="shift">Night Shift</label>
+ <input id="shift"type="checkbox">
+</div>
+
+<hr>
+<hr>
+<hr>
+
+
+
+
+</body>
+
+</html>
